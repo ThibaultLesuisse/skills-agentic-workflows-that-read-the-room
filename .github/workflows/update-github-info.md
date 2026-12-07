@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -31,8 +32,9 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch both
-https://github.blog/latest/ and https://github.blog/changelog/ with `web_fetch`.
+Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch
+https://github.blog/latest/, https://github.blog/changelog/, and
+https://awesome-copilot.github.com/workflows/ with `web_fetch`.
 
 Identify recent, verifiable updates that are useful to developers and fit
 Mona's editorial notes. Keep summaries short and practical, cite each update
